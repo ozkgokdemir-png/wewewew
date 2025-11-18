@@ -1,0 +1,7 @@
+{
+  "name": "DesignSpark AI - Simple",
+  "description": "A simple room makeover app. Upload a photo of your space, and our AI will generate a redesigned version based on styles or text prompts.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
